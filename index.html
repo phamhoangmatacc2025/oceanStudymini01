@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>OceanStudy Mini — Luyện đề nhanh gọn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Modal Thanh toán SePay VietQR -->
+  <div id="sepay-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeSepayModal()" aria-label="Đóng">✕</button>
+      <div id="sepay-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal Tài khoản Học sinh & Gói 1 Kỳ Thi -->
+  <div id="auth-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeAuthModal()" aria-label="Đóng">✕</button>
+      <div id="auth-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Chatbot hỗ trợ thành viên -->
+  <div id="chatbot-root"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
